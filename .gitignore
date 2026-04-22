@@ -1,0 +1,76 @@
+# =========================
+# PYTHON
+# =========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# =========================
+# VIRTUAL ENVIRONMENTS
+# =========================
+.venv/
+venv/
+env/
+ENV/
+
+# =========================
+# JUPYTER
+# =========================
+.ipynb_checkpoints/
+
+# =========================
+# MODEL OUTPUTS (IMPORTANT)
+# =========================
+outputs/checkpoints/
+outputs/figures/
+outputs/logs/
+
+# If you ever save models elsewhere
+*.pt
+*.pth
+
+# =========================
+# DATA (if added later)
+# =========================
+data/
+*.csv
+*.parquet
+
+# =========================
+# LOG FILES
+# =========================
+*.log
+
+# =========================
+# OS FILES
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# BUILD / PACKAGING
+# =========================
+build/
+dist/
+*.egg-info/
+
+# =========================
+# IDE
+# =========================
+.vscode/
+.idea/
+
+# =========================
+# TEMP FILES
+# =========================
+*.tmp
+*.temp
+
+# =========================
+# OPTIONAL: IGNORE FULL OUTPUTS FOLDER
+# (use this if you want everything inside outputs ignored)
+# =========================
+outputs/
+!outputs/.gitkeep

@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "deep-derivatives"
+version = "0.1.0"
+description = "A modular deep learning framework for derivative pricing with supervised neural networks and Physics-Informed Neural Networks."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [
+    { name = "Francesco Demuro" }
+]
+dependencies = [
+    "torch>=2.2",
+    "numpy>=1.24",
+    "matplotlib>=3.7",
+    "pyyaml>=6.0"
+]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
