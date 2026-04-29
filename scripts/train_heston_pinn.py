@@ -1,13 +1,13 @@
+from __future__ import annotations
+
+"""Convenience entry point for Heston PINN training.
+
+For paper reproduction, prefer:
+    python scripts/run_heston_stress_test.py
 """
-Training script for a Heston Physics-Informed Neural Network (PINN).
 
-Planned extension of the current project.
+from run_heston_stress_test import main
 
-This script will include:
-- sampling of Heston interior and terminal collocation points,
-- computation of the Heston PDE residual,
-- terminal and boundary losses,
-- model training and checkpoint saving.
 
-Currently not implemented.
-"""
+if __name__ == "__main__":
+    main()
