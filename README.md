@@ -1,4 +1,21 @@
-# Deep Derivatives: Reliability Diagnostics for Neural Option-Pricing Models
+# Deep Derivatives: Neural Option Pricing and Hedging Risk
+
+## Residual-to-hedging extension (22 October 2026)
+
+The executed programming package supporting **From PDE Residuals to Hedging Risk: A Posteriori Diagnostics for Neural Option Pricing with Trading Costs and Volatility Misspecification** is available in [`hedging_risk/`](hedging_risk/README.md).
+
+It adds discounted delta-hedging accounts with opening and liquidation costs, a five-term P&L decomposition, volatility-misspecification stress tests, occupation-based residual validation, and an equal-budget comparison of ten saved PINNs across five training seeds. Analytical Black–Scholes and Crank–Nicolson baselines, raw results, paired path errors, and independent accounting checks are included.
+
+```bash
+cd hedging_risk
+python -m pip install -r requirements.txt
+python verify.py
+python report_results.py
+```
+
+The shipped results use 12,000 shared test paths. The five-seed interval for the occupation-minus-uniform net hedge RMSE difference includes zero; these experiments do not establish a universal occupation-training advantage. See the package README for the full protocol and [`SOURCE.md`](hedging_risk/SOURCE.md) for recovery provenance.
+
+## Earlier reliability-diagnostics implementation
 
 This repository contains the reproducible Python implementation supporting the manuscript:
 

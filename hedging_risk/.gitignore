@@ -1,0 +1,6 @@
+build/
+__pycache__/
+# These are small, fixed artifacts of the executed study.
+!checkpoints/*.pt
+!results/*.csv
+!results/*.log

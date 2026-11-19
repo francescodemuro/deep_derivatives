@@ -1,0 +1,14 @@
+[
+  {
+    "criterion": "u_residual_discounted",
+    "selected": "uniform_71",
+    "test_net_rmse": 4.336908123225112,
+    "test_gross_rmse": 4.416695062480441
+  },
+  {
+    "criterion": "o_residual_discounted",
+    "selected": "occupation_51",
+    "test_net_rmse": 2.821356608180815,
+    "test_gross_rmse": 2.8884200763328662
+  }
+]

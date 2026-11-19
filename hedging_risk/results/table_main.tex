@@ -1,0 +1,12 @@
+\begin{table*}[t]
+\centering\footnotesize\setlength{\tabcolsep}{3pt}
+\caption{Matched-volatility call comparison: 63 rebalances, 5 bp spread, 12,000 shared test paths. Neural rows average five final-iterate runs; variability is reported separately. Price/Greek errors use occupation states with at least one trading day remaining; residuals use the full horizon. Gross excludes costs; net includes opening and liquidation. Common-price RMSE uses analytical initial capital. Prices, surpluses and RMSEs are dollars, delta error is dimensionless, gamma error is inverse dollars, and residual RMS is dollars/year.}
+\label{tab:main}
+\begin{tabular}{lrrrrrrrrrr}\toprule
+ & \shortstack{Price\\RMSE} & \shortstack{Delta\\RMSE} & \shortstack{Gamma\\RMSE} & \shortstack{Uniform\\residual} & \shortstack{Occupation\\residual} & \shortstack{Net\\mean} & \shortstack{Net\\SD} & \shortstack{Gross\\RMSE} & \shortstack{Net\\RMSE} & \shortstack{Common\\RMSE}\\\midrule
+Analytical BS & 0.0000 & 0.0000 & 0.0000 & 0.00 & 0.00 & -0.181 & 0.440 & 0.430 & 0.475 & 0.475 \\
+Finite difference & 0.0013 & 0.0003 & 0.0002 & 0.39 & 1.24 & -0.182 & 0.440 & 0.430 & 0.476 & 0.476 \\
+Uniform PINN & 4.3121 & 0.2200 & 0.0360 & 7.46 & 6.92 & 4.813 & 2.290 & 5.432 & 5.355 & 2.291 \\
+Occupation PINN & 3.3193 & 0.2291 & 0.0349 & 62.56 & 5.47 & 3.015 & 2.410 & 3.936 & 3.872 & 2.412 \\
+\bottomrule\end{tabular}
+\end{table*}

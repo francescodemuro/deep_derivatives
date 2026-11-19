@@ -1,0 +1,9 @@
+{
+  "seconds": 122.25456110999994,
+  "n_paths": 12000,
+  "nfine": 1008,
+  "seed_paths": 20261022,
+  "seed_states": 311003,
+  "paths_outside_FD_domain": 0,
+  "max_stock": 149.5063172941675
+}

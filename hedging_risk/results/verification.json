@@ -1,0 +1,8 @@
+{
+  "cash_recursion_put_False": 3.268496584496461e-13,
+  "cash_recursion_put_True": 4.569677969357144e-13,
+  "perturbation_delta": 1.094304363870492e-16,
+  "perturbation_gamma": 6.938893903907228e-18,
+  "perturbation_residual": 1.3322676295501878e-15,
+  "deterministic_residual_sign": 0.0
+}
